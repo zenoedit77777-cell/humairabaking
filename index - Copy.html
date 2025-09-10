@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- এনিমেটেড ব্যাকগ্রাউন্ড -->
+  <div class="animated-bg"></div>
+
+  <!-- মেইন কন্টেইনার -->
+  <div class="contact-container">
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+      <h2>Get in Touch</h2>
+      <hr>
+
+      <!-- Access Key -->
+      <input type="hidden" name="access_key" value="ca975d92-2cd0-4e5e-88a5-1a34e6d12317">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="location" placeholder="Your Location" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <!-- ফুটার -->
+  <footer>
+    <p>
+      © 2025 Humaira Baking House | Powered by <a href="https://web3forms.com" target="_blank">Web3Forms</a> |
+      
+    </p>
+  </footer>
+
+</body>
+</html>

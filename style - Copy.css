@@ -1,0 +1,128 @@
+/* রিসেট */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* বডি স্টাইল */
+body {
+  height: 100vh;
+  background-color: #111; /* ডার্ক ব্যাকগ্রাউন্ড */
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+
+/* এনিমেটেড ব্যাকগ্রাউন্ড */
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(-45deg, #1d1f20, #ff69b4, #1d1f20, #ff1493);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  z-index: -1;
+  opacity: 0.3;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* কন্টেইনার */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+/* ফর্ম ডিজাইন */
+.contact-form {
+  background-color: rgba(255, 192, 203, 0.1); /* হালকা গোলাপি ব্যাকগ্রাউন্ড */
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  max-width: 500px;
+  width: 90%;
+}
+
+.contact-form h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #fff;
+  text-align: center;
+}
+
+.contact-form hr {
+  border: 0;
+  height: 3px;
+  background: #ff69b4;
+  width: 50px;
+  margin: 10px auto 30px;
+}
+
+/* ইনপুট ফিল্ডস */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+/* বাটন */
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  background: #ff69b4;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #ff1493;
+}
+
+/* ফুটার */
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  color: #aaa;
+  background: transparent;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+footer a {
+  color: #ff69b4;
+  text-decoration: none;
+}
+
+footer code {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 5px;
+  border-radius: 3px;
+}
